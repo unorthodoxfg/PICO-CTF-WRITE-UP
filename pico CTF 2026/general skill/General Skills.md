@@ -1,0 +1,11 @@
+# picoCTF 2026 — General Skills
+
+## Challenge write-ups
+
+- [[pico CTF 2026/general skill/MY GIT|MY GIT]]
+- [[pico CTF 2026/general skill/bytemancy|BYTEMANCY-1]]
+- [[pico CTF 2026/general skill/printer shares|Printer Shares]]
+
+## Reference notes
+
+- [[pico CTF 2026/general skill/ASCII|ASCII]]

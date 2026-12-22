@@ -1,5 +1,7 @@
 # MY GIT
 
+[[pico CTF 2026/general skill/General Skills|General Skills index]]
+
 ## Challenge overview
 
 The challenge uses a custom Git server. To retrieve the flag, push a file named `flag.txt` in a commit authored as `root <root@picoctf>`.

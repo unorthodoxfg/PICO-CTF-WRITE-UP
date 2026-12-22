@@ -1,5 +1,7 @@
 # Printer Shares
 
+[[pico CTF 2026/general skill/General Skills|General Skills index]]
+
 ## Challenge overview
 
 - **Event:** picoCTF 2026
